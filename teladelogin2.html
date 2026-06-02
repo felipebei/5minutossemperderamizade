@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5min Sem Perder Amizade</title>
+    <link rel="stylesheet" href="estilo_5minspa2.css">
+    <link rel="icon" href="Logos2/favicon_5minspa.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+    
+    <header>
+        <a href="index.html"><img src="Logos2/logoletra.png" alt="Logo 5 Minutos Sem Perder Amizade"></a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <nav id="menu">
+            <ul>
+                <li><a href="teladelogin2.html" target="_blank">LOGIN</a></li>
+                <li><a href="#o-evento">O EVENTO</a></li>
+                <li><a href="#sobre-5min">SOBRE 5MIN S.P.A.</a></li>
+                <li><a href="#como-funciona">COMO FUNCIONA</a></li>
+                <li><a href="#redes-sociais">MÍDIAS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="tudo">
+
+        <div class="formularios">
+
+            <fieldset class="form-box">
+                <legend>LOGIN</legend>
+                <div class="campos">
+                    <label for="login-email">E-mail</label>
+                    <input type="email" id="login-email" placeholder="seuemail@email.com">
+
+                    <label for="login-senha">Senha</label>
+                    <input type="password" id="login-senha">
+
+                    <a href="" class="esqueci-senha">Esqueci minha senha</a>
+
+                    <button class="botao">ENTRAR</button>
+                </div>
+            </fieldset>
+
+            <fieldset class="form-box">
+                <legend>CADASTRO</legend>
+                <div class="campos">
+                    <label for="cad-email">E-mail</label>
+                    <input type="email" id="cad-email" placeholder="seuemail@email.com">
+
+                    <label for="cad-nome">Nome Completo</label>
+                    <input type="text" id="cad-nome" placeholder="Seu nome completo">
+
+                    <label for="cad-senha">Senha</label>
+                    <input type="password" id="cad-senha">
+
+                    <label for="cad-confirma">Confirme a Senha</label>
+                    <input type="password" id="cad-confirma">
+
+                    <div class="form-botoes">
+                        <button class="botao botao-limpar" type="reset">LIMPAR</button>
+                        <button class="botao" type="submit">ENVIAR</button>
+                    </div>
+                </div>
+            </fieldset>
+
+        </div>
+
+    </div>
+
+
+    <!-- ======== FOOTER ======== -->
+
+    <footer>
+         © 5 min Sem Perder Amizade | 2026
+    </footer>
+
+
+    <!-- ======== JAVA ======== -->
+
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const menu = document.getElementById('menu');
+
+        menuBtn.addEventListener('click', function() {
+            menu.classList.toggle('aberto');
+        });
+
+        function abrirDetalhesDesktop() {
+        if (window.innerWidth >= 1000) {
+            document.querySelectorAll('details').forEach(function(d) {
+                d.setAttribute('open', true);
+            });
+        }
+        }
+
+        abrirDetalhesDesktop();
+        window.addEventListener('resize', abrirDetalhesDesktop);
+    </script>
+
+</body>
+
+</html>
